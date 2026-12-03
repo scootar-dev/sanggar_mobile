@@ -67,7 +67,7 @@ jobs:
           name: sanggar-mulya-bhakti
           path: ${{ env.FINAL_APK_PATH }}
       
-       - name: 🚀 Create or Update Latest Release
+      - name: 🚀 Create or Update Latest Release
         if: success() && github.ref == 'refs/heads/main'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
