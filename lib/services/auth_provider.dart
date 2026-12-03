@@ -101,7 +101,7 @@ class AuthProvider extends ChangeNotifier {
   // 📸 FUNGSI UPLOAD FOTO PROFIL
   Future<void> uploadFoto(File imageFile) async {
     try {
-      final url = Uri.parse('https://senindrai.my.id/api/v1/auth/foto');
+      final url = Uri.parse('https://sanggarmulyabhakti.com/api/v1/auth/foto');
       final request = http.MultipartRequest('POST', url);
       final savedToken = await ApiService.getToken();
 

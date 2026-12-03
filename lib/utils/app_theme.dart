@@ -27,8 +27,8 @@ Color get kBorder       => gIsDarkMode ? const Color(0xFF333333) : const Color(0
 Color get kBorder2      => gIsDarkMode ? const Color(0xFF2A2A2A) : const Color(0xFFF0EBE5);
 
 // Menggunakan Server Production
-String get kBaseUrl => 'https://senindrai.my.id';
-String get kApiUrl  => 'https://senindrai.my.id/api/v1';
+String get kBaseUrl => 'https://sanggarmulyabhakti.com';
+String get kApiUrl  => 'https://sanggarmulyabhakti.com/api/v1';
 
 String getImageUrl(String? path) {
   if (path == null || path.isEmpty) return '';

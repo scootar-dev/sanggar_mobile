@@ -80,7 +80,7 @@ class _ArchiveScreenState extends State<ArchiveScreen> {
                 children: [
                   Expanded(
                     child: Text(
-                      'Sanggar Tari',
+                      'Sanggar Mulya Bhakti',
                       style: TextStyle(
                         color: kPrimary,
                         fontSize: 24,

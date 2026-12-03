@@ -187,7 +187,7 @@ class EventDetailScreen extends StatelessWidget {
                      Icon(Icons.description_outlined, color: kPrimary),
                      SizedBox(width: 12),
                      Expanded(child: Text('Buka Dokumen Sinopsis', style: AppText.bodySm.copyWith(fontWeight: FontWeight.w700, color: kPrimary))),
-                     Icon(Icons.open_in_new_rounded, color: kTextLight, size: 16),
+                     Icon(Icons.open_in_new_rounded, size: 16),
                   ])
                 ),
               ),

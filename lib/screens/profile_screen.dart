@@ -131,7 +131,7 @@ class _LoggedInView extends StatelessWidget {
         ),
         centerTitle: true,
         title: const Text(
-          'Sanggar Tari',
+          'Sanggar Mulya Bhakti',
           style: TextStyle(
             color: Color(0xFFC84B31),
             fontSize: 22,

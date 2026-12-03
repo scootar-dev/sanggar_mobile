@@ -115,7 +115,7 @@ class _PenjadwalanScreenState extends State<PenjadwalanScreen>
                   // Judul Tengah
                   Expanded(
                     child: Text(
-                      'Sanggar Tari',
+                      'Sanggar Mulya Bhakti',
                       textAlign: TextAlign.center,
                       style: TextStyle(
                         color: kPrimary,
