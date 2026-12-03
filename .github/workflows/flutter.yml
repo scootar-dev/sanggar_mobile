@@ -91,5 +91,5 @@ jobs:
           curl --fail --show-error -X POST \
           "https://api.telegram.org/bot${{ secrets.TELEGRAM_BOT_TOKEN }}/sendMessage" \
           -d chat_id="${{ secrets.TELEGRAM_CHAT_ID }}" \
-          --data-urlencode "text=✅ Build Sanggar Mulya Bhakti berhasil!%0A%0AKlik tombol di bawah untuk download APK." \
+          --data-urlencode "text=✅ Build Sanggar Mulya Bhakti berhasil! Klik tombol di bawah untuk download APK." \
           --data-urlencode "reply_markup={\"inline_keyboard\":[[{\"text\":\"⬇️ Download APK\",\"url\":\"$RELEASE_URL\"}]]}"
